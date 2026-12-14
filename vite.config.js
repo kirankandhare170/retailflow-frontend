@@ -11,7 +11,7 @@ export default defineConfig({
 
     proxy: {
       '/api': {
-        target: 'http://localhost:8080',
+        target: 'https://retailflow-backend-production-12c9b9c1.up.railway.app',
         changeOrigin: true
       }
     }
