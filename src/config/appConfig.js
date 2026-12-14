@@ -6,7 +6,7 @@ const appConfig = {
 
   appDescription: "Modern multi-tenant retail point of sale software",
 
-  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || "",
+  apiBaseUrl: import.meta.env.VITE_API_BASE_URL || "/api",
 
   currency: "INR",
   currencyLocale: "en-IN",
